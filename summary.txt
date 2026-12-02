@@ -1,9 +1,5 @@
-BUR 2026-12-01 (Tue Dec 1, 5:39PM CT)
-Survivor: Michigan Wolverines 100.0% vs Miss Valley St Delta Devils, 6:00pm
-Pick'em: 31 games with a 0.5+ edge or 3MW play (pick only those; skip coin flips)
-Pick'em: 29 of 47 games moved 0.5+ since 3am
-  Stonehill Skyhawks @ Providence Friars: -31.5 -> -29.5
-  New Haven Chargers @ Delaware St Hornets: -1.5 -> +0.5
-  Wagner Seahawks @ Marquette Golden Eagles: -36.5 -> -34.5
-  Northern Iowa Panthers @ Kansas Jayhawks: -30.5 -> -28.5
-  Mercyhurst Lakers @ West Virginia Mountaineers: -30.5 -> -29
+BUR 2026-12-01 (Tue Dec 1, 8:50PM CT)
+Survivor: Seattle Redhawks 97.5% vs Norfolk St Spartans, 9:00pm
+Pick'em: 1 games with a 0.5+ edge or 3MW play (pick only those; skip coin flips)
+Pick'em: 1 of 2 games moved 0.5+ since 3am
+  Norfolk St Spartans @ Seattle Redhawks: -21.5 -> -20.5

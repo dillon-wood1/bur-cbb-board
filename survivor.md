@@ -17,7 +17,7 @@ _Strikes logged: 1 of 3._
 | Portland St Vikings | 180 | Eastern Washington Eagles | 66.4% | ML | +38.71% | 0.00 | 85.3% |  |  |
 | CSU Northridge Matadors | 174 | Cal Poly Mustangs | 64.5% | ML | +41.48% | 0.00 | 86.7% |  |  |
 | North Dakota St Bison | 248 | UC Davis Aggies | 63.1% | ML | +43.77% | 0.00 | 70.5% |  |  |
-| Utah Valley Wolverines | 132 | Long Beach St 49ers | 70.2% | ML | +44.69% | 20.66 | 92.1% |  |  |
+| Utah Valley Wolverines | 132 | Long Beach St 49ers | 70.6% | ML | +44.11% | 20.66 | 92.1% |  |  |
 | Wright St Raiders | 101 | Milwaukee Panthers | 62.8% | ML |  | 32.87 | 97.2% |  |  |
 | James Madison Dukes | 116 | Elon Phoenix | 57.5% | ML |  | 0.00 | 95.6% |  |  |
 | Southern Utah Thunderbirds | 282 | Idaho State Bengals | 57.0% | ML |  | 0.00 | 63.9% |  |  |

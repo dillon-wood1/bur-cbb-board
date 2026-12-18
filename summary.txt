@@ -1,9 +1,5 @@
-BUR 2026-12-17 (Thu Dec 17, 4:45PM CT)
-Survivor: Oklahoma Sooners 99.1% vs Jackson St Tigers, 8:00pm
-Pick'em: 11 games with a 0.5+ edge or 3MW play (pick only those; skip coin flips)
-Pick'em: 11 of 14 games moved 0.5+ since 3am
-  Holy Cross Crusaders @ Texas A&M Aggies: -41.5 -> -44.5
-  Jackson St Tigers @ Oklahoma Sooners: -27 -> -25
-  Bethune-Cookman Wildcats @ Iowa Hawkeyes: -26.5 -> -25
-  Coppin St Eagles @ Liberty Flames: -21.5 -> -20.5
-  Manhattan Jaspers @ Wagner Seahawks: -1.5 -> -2.5
+BUR 2026-12-17 (Thu Dec 17, 8:10PM CT)
+Survivor: Oregon St Beavers 98.4% vs Cleveland St Vikings, 8:30pm
+Pick'em: 1 games with a 0.5+ edge or 3MW play (pick only those; skip coin flips)
+Pick'em: 1 of 1 games moved 0.5+ since 3am
+  Cleveland St Vikings @ Oregon St Beavers: -21.75 -> -22.5

@@ -4,8 +4,6 @@ _Strikes logged: 1 of 3._
 
 _Field: no numbers logged yet (open a "Field update" issue from the GitHub app)._
 
-**Logged today: Dayton.** Table below is what's left, for reference only.
-
 | Team | KP | Opp | Line | Win % | Src | Season cost vs best | Future value | Best Jan+ game | Tourney | Flag |
 |---|---|---|---|---|---|---|---|---|---|---|
 
